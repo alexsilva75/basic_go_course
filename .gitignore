@@ -1,0 +1,36 @@
+# Compiled binaries and local executables
+# (Matches default names or common build target directories)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+out/
+
+# Test artifacts
+*.test
+*.out
+coverage.txt
+
+# Dependency directories
+# (Only ignored if you vendor your dependencies manually via 'go mod vendor')
+# vendor/
+
+# Go workspaces
+go.work
+go.work.sum
+
+# Development and IDE settings
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment configurations and secrets
+.env
+.env.*
